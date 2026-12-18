@@ -2,7 +2,7 @@
 
 T1 sandbox · push/merge free · authority `.agent-harness/tier.json` (its notes carry the promotion
 criteria; return sessions are not one) · persistent exact-commit CI · dual-runtime (Codex reads `AGENTS.md`; Claude does not load it, so read its §5 invariants before
-product changes). Start inline; a read-only review subagent is always allowed (global law 2g). No deny
+product changes). Start inline; a read-only review subagent is always allowed (global law 3g). No deny
 floor is guaranteed on this host: act as if nothing catches an irreversible command. Global laws are auto-injected. State, open questions, the 10 decisions: `HANDOFF.md`.
 
 ## What this is
